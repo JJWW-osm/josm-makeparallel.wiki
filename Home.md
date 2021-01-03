@@ -9,12 +9,16 @@ In order to use this plugin you need to select **four** nodes
 * the third node marks the end of the source segment
 * the fourth node marks the end of the destination segment
 
+Further requirements
 * first and third node should be part of the same way and can't be part of multiple ways
 * idem for second and forth node
 
+Other information
+* the segments should be running in the same direction
+* the distance between the first and second node determines the distance between the parallel segments
 * nodes will be added or removed from the destination segment to match the number off nodes in the source segment
 * plugin will abort if the removed nodes have tags or are part of multiple ways
-* the distance between the first and second node determines the distance between the parallel segments
+
 
 ### Example
 ![Example](https://i.postimg.cc/FHfHy16G/Make-Parallel.gif)
