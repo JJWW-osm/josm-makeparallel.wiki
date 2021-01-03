@@ -1,6 +1,5 @@
 # MakeParallel plugin for JOSM
 
-### README
 Make segments of ways parallel to each other.
 
 In order to use this plugin you need to select **four** nodes
